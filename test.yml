@@ -1,0 +1,17 @@
+name: Impresiones en Consola
+
+on:
+  push:
+    branches:
+      - test_1
+
+jobs:
+  imprimir-mensajes:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Imprimir mensajes en consola
+        run: |
+          echo "Impresión 1"
+          echo "Impresión 2"
+          echo "Impresión 3"
